@@ -3,6 +3,8 @@ from categories.models import Category
 from products.models import Product
 
 
+import utils.transport
+import utils.session
 def run():
 
   pro= Category.objects.prefetch_related('products').all()
